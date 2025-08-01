@@ -1,0 +1,29 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+img {
+  width: 300px;
+  height: auto;
+}
+
+.container {
+  border: 2px solid black;
+  margin: 20px;
+  padding: 100px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  color: white;
+  background-color: rgb(185, 18, 18);
+  border-color: red;
+  padding: 5px 15px 5px 15px;
+}
+
+button:active {
+  background-color: rgb(227, 19, 19);
+}

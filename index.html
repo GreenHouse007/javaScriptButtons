@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="https://hips.hearstapps.com/hmg-prod/images/cute-cat-photos-1593441022.jpg?crop=1.00xw:0.753xh;0,0.153xh&resize=1200:*"
+        alt=""
+      />
+      <p class="instruction">
+        This project is inside a small container, you can click to add to the
+        counter or hold down the button to speed up the counter.
+      </p>
+      <h2 id="h2">Select your color <span id="colorOutput"></span></h2>
+      <label>red:</label>
+      <input type="range" id="rangeRed" value="0" min="0" max="255" />
+      <label>green:</label>
+      <input type="range" id="rangeGreen" value="139" min="0" max="255" />
+      <label>blue:</label>
+      <input type="range" id="rangeBlue" value="168" min="0" max="255" />
+      <br />
+      <button id="red-button">Button</button>
+      <p>Clicks: <span id="clicks">0</span></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
